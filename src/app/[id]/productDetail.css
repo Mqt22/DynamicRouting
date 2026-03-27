@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    justify-content: start;
+    align-items: self-start;
+    flex-direction: column;
+    padding: min(5%, 10%);
+    gap: 20px;
+}
+
+.product-h2{
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 566px){
+    .product-h1{
+        font-size: 1.2rem;
+    }
+}
